@@ -273,61 +273,7 @@ const ProductList = () => {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
-        <div className="bg-white rounded-lg shadow p-6">
-          <div className="flex items-center">
-            <div className="p-3 rounded-full bg-blue-100 mr-4">
-              <span className="text-blue-600 text-xl">📦</span>
-            </div>
-            <div>
-              <p className="text-gray-600 text-sm">Total Products</p>
-              <p className="text-2xl font-bold">{products.length}</p>
-            </div>
-          </div>
-        </div>
-        
-        <div className="bg-white rounded-lg shadow p-6">
-          <div className="flex items-center">
-            <div className="p-3 rounded-full bg-green-100 mr-4">
-              <span className="text-green-600 text-xl">✅</span>
-            </div>
-            <div>
-              <p className="text-gray-600 text-sm">In Stock</p>
-              <p className="text-2xl font-bold">
-                {products.filter(p => p.stock > 0).length}
-              </p>
-            </div>
-          </div>
-        </div>
-        
-        <div className="bg-white rounded-lg shadow p-6">
-          <div className="flex items-center">
-            <div className="p-3 rounded-full bg-red-100 mr-4">
-              <span className="text-red-600 text-xl">⛔</span>
-            </div>
-            <div>
-              <p className="text-gray-600 text-sm">Out of Stock</p>
-              <p className="text-2xl font-bold">
-                {products.filter(p => p.stock === 0).length}
-              </p>
-            </div>
-          </div>
-        </div>
-        
-        <div className="bg-white rounded-lg shadow p-6">
-          <div className="flex items-center">
-            <div className="p-3 rounded-full bg-purple-100 mr-4">
-              <span className="text-purple-600 text-xl">💰</span>
-            </div>
-            <div>
-              <p className="text-gray-600 text-sm">Total Value</p>
-              <p className="text-2xl font-bold">
-                ₹{products.reduce((acc, product) => acc + (product.price * product.stock), 0).toFixed(2)}
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
+
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
         {products.map((product) => (
